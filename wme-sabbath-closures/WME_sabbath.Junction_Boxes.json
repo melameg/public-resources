@@ -522,5 +522,13 @@
       1232047,
       2367001
     ]
+  },
+  "15186": {
+    "url": "https://www.waze.com/he/editor/?env=il&lon=34.99983&lat=31.74427&s=3638528&zoomLevel=20&marker=false&bigJunctions=15186&tab=feature_editor",
+    "segments": [
+      1252051,
+      1252050,
+      1252052
+    ]
   }
 }

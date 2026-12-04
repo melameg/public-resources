@@ -2346,7 +2346,13 @@
     "streetName": "שמגר"
   },
   {
-    "permalink": "&lon=35.20833&lat=31.79362&segments=1784031",
+    "permalink": "&lat=31.793529&lon=35.208454&segments=2529442",
+    "likeCity": "TelAviv",
+    "cityName": "ירושלים",
+    "streetName": "שמגר"
+  },
+  {
+    "permalink": "&lat=31.793075&lon=35.208525&segments=2529443",
     "likeCity": "TelAviv",
     "cityName": "ירושלים",
     "streetName": "שמגר"
