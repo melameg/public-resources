@@ -26,6 +26,7 @@
 
 - [4711](https://www.waze.com/he/editor/?env=il&lon=34.96764&lat=32.05525&s=3638528&zoom=8&segments=2442197)
 - [4711](https://www.waze.com/he/editor/?env=il&lon=34.96764&lat=32.05525&s=3638528&zoom=8&segments=2442195)
+- [חבקוק](https://www.waze.com/he/editor/?env=il&lon=34.96367&lat=32.05848&s=3638528&zoom=8&segments=2449271)
 - [רבי יהודה הנשיא](https://www.waze.com/he/editor/?env=il&lon=34.94530&lat=32.05273&s=3638528&zoom=8&segments=1683068)
 - [רבי יהודה הנשיא](https://www.waze.com/he/editor/?env=il&lon=34.94508&lat=32.05264&s=3638528&zoom=8&segments=1784154)
 - [רבי יהודה הנשיא](https://www.waze.com/he/editor/?env=il&lon=34.94482&lat=32.05274&s=3638528&zoom=8&segments=1783618)
