@@ -1,8 +1,14 @@
 [
   {
-    "permalink": "&lat=32.05848&lon=34.96367&segments=2449271",
+    "permalink": "&lat=32.49412&lon=34.98647&segments=2534486",
     "likeCity": "TelAviv",
-    "cityName": "אלעד",
-    "streetName": "חבקוק"
+    "cityName": "ללא יישוב",
+    "streetName": "ללא רחוב"
+  },
+  {
+    "permalink": "&lat=32.49291&lon=34.98592&segments=2534485",
+    "likeCity": "TelAviv",
+    "cityName": "ללא יישוב",
+    "streetName": "ללא רחוב"
   }
 ]

@@ -534,7 +534,8 @@
 - [שבט זבולון](https://www.waze.com/he/editor/?env=il&lon=34.90053&lat=31.93755&s=3638528&zoom=8&segments=1902203)
 ### ללא יישוב
 
-- [ללא רחוב](https://www.waze.com/he/editor/?env=il&lon=34.98632&lat=32.49386&s=3638528&zoom=8&segments=1937957)
+- [ללא רחוב](https://www.waze.com/he/editor/?env=il&lon=34.98647&lat=32.49412&s=3638528&zoom=8&segments=2534486)
+- [ללא רחוב](https://www.waze.com/he/editor/?env=il&lon=34.98592&lat=32.49291&s=3638528&zoom=8&segments=2534485)
 ### ללא עיר
 
 - [ללא רחוב](https://www.waze.com/he/editor/?env=il&lon=34.94642&lat=32.05424&s=3638528&zoom=8&segments=1509218)

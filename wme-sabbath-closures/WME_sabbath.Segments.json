@@ -2640,7 +2640,13 @@
     "streetName": "שבט זבולון"
   },
   {
-    "permalink": "&lat=32.49386&lon=34.98632&segments=1937957",
+    "permalink": "&lat=32.49412&lon=34.98647&segments=2534486",
+    "likeCity": "TelAviv",
+    "cityName": "ללא יישוב",
+    "streetName": "ללא רחוב"
+  },
+  {
+    "permalink": "&lat=32.49291&lon=34.98592&segments=2534485",
     "likeCity": "TelAviv",
     "cityName": "ללא יישוב",
     "streetName": "ללא רחוב"
