@@ -4911,11 +4911,6 @@
       "name": "Shoham",
       "gis": "v5.gis-net.co.il"
     },
-    "739": {
-      "name": "Tira",
-      "gis": "v5.gis-net.co.il",
-      "displayName": "Tira"
-    },
     "1341": {
       "name": "Tzafat",
       "gis": "v5.gis-net.co.il",
@@ -5834,6 +5829,11 @@
       "gis": "up.intertown.co.il",
       "displayName": "Talmei Yehi'El",
       "suffix": "public"
+    },
+    "739": {
+      "name": "tira",
+      "gis": "v7.gis-net.co.il",
+      "displayName": "Tira"
     }
   },
   "gis": {
@@ -5856,6 +5856,10 @@
     "v5.gis-net.co.il": {
       "url": "https://v5.gis-net.co.il/v5/",
       "functionName": "v5GisNet"
+    },
+    "v7.gis-net.co.il": {
+      "url": "https://v7.gis-net.co.il/v7/",
+      "functionName": "v7GisNet"
     },
     "gis.mavo.co.il": {
       "url": "https://gis.mavo.co.il/v5/",
