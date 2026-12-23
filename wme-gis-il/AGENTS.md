@@ -16,6 +16,8 @@ There is no build, formatter, linter, or automated test framework. After an edit
 
 ## Commits & Pull Requests
 
+Never commit or push `cities2Gis.json` unless the user explicitly asks for that action. A request to add or edit a GIS mapping does not authorize a commit or push.
+
 Recent commits use short, task-specific subjects such as `fix karmiel prefix` and `Add GIS for בית אריה (438)`; no strict prefix is required. Describe the affected city or council and the GIS change in a pull request. Include the city IDs, source of the mapping, and validation performed. Add an issue link when one exists; screenshots are useful only when the editor display is relevant.
 
 ## Companion Instructions

@@ -4,6 +4,8 @@
 
 Read [`AGENTS.md`](AGENTS.md) for repository structure, editing conventions, validation commands, and commit and pull request guidance. Keep shared instructions in this file and `AGENTS.md` aligned when either changes.
 
+Never commit or push `cities2Gis.json` unless the user explicitly asks for that action. A request to add or edit a GIS mapping does not authorize a commit or push.
+
 ## Updating cities2Gis.json
 
 ## CLAUDE.md — wme-gis-il

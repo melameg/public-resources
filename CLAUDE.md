@@ -40,7 +40,7 @@ Each subdirectory serves a specific WME userscript:
 Since there is no build or validation step, edits are made directly to the JSON/text files. After editing:
 
 1. Validate JSON manually: `python3 -m json.tool <file>` (use `python3 -c "import json,codecs; json.load(codecs.open('<file>','r','utf-8-sig'))"` for BOM files).
-2. Commit and push — the scripts fetch data live from the GitHub raw URL, so changes take effect immediately after pushing to master.
+2. Commit and push — the scripts fetch data live from the GitHub raw URL, so changes take effect immediately after pushing to master. Exception: never commit or push `wme-gis-il/cities2Gis.json` unless the user explicitly asks for that action. A request to add or edit a GIS mapping does not authorize a commit or push.
 
 The consuming userscripts are in the sibling repo under `greasyfork/`.
 
