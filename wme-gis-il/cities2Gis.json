@@ -3286,11 +3286,6 @@
       "gis": "metrogis.metropolinet.co.il",
       "displayName": "Nof HaGalil"
     },
-    "1365": {
-      "name": "qatzringispub",
-      "gis": "orhitec.erpgis.co.il",
-      "displayName": "Katzrin"
-    },
     "337": {
       "name": "azr",
       "gis": "up.intertown.co.il",
@@ -5839,6 +5834,10 @@
       "name": "tira",
       "gis": "v7.gis-net.co.il",
       "displayName": "Tira"
+    },
+    "1365": {
+      "gis": "https://geo.erpgis.co.il/orhitec/planning-katzrin",
+      "displayName": "Katzrin"
     }
   },
   "gis": {
