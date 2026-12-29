@@ -79,3 +79,9 @@ A more complete alternative is `cf-nodejs-apps/generated/map-update-requests/cit
 - `generated/map-update-requests/cities.json`: `coordinates: [lon, lat]` (flat array of numbers); also has an extra `areaManagers` field.
 
 When looking up a city ID by Hebrew name and it's missing from `wme-objects-info/cities.json`, check `generated/map-update-requests/cities.json` as the authoritative fallback.
+
+### Adding an alternative city name
+
+Alternative spellings belong in the existing city entry in `wme-objects-info/cities.json`. Find the city by its current `name` (and confirm its ID if needed), then add the exact requested spelling to an `alternativeNames` array. Append to the array if it already exists; avoid duplicates. Keep the canonical `name`, `englishName`, coordinates, and other city files unchanged unless the request says otherwise. For example, city `1231` has `name: "עין אל-אסד"` and `alternativeNames: ["עין אל אסד"]`.
+
+Keep the edit limited to that city entry and preserve the file's formatting. Validate with `python3 -m json.tool wme-objects-info/cities.json >/dev/null`, then review `git diff --check` and `git diff -- wme-objects-info/cities.json`. Honor any request to leave the change uncommitted for review.

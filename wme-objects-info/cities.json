@@ -6473,6 +6473,9 @@
     "1231": {
         "countryID": 106,
         "name": "עין אל-אסד",
+        "alternativeNames": [
+            "עין אל אסד"
+        ],
         "englishName": "Ein El-Assad",
         "coordinates": {
             "lon": "35.400220",
