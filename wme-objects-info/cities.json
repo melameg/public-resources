@@ -6455,6 +6455,9 @@
     "1229": {
         "countryID": 106,
         "name": "עילוט",
+        "alternativeNames": [
+            "עיילוט"
+        ],
         "englishName": "Eilut",
         "coordinates": {
             "lon": "35.262753",
